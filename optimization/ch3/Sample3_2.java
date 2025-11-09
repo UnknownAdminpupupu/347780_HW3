@@ -1,0 +1,9 @@
+public class Sample3_2 {
+    public static void main(String[] args) {
+        Car car1 = new Car(); 
+        
+        car1.setCar(1234, 20.5); 
+        
+        car1.show();
+    }
+}

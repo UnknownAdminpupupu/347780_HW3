@@ -1,0 +1,30 @@
+import java.util.Scanner;
+import java.util.Arrays;
+
+public class Sample2_20 {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("請輸入5個人的分數");
+
+        int[] test = new int[5];
+        for (int i = 0; i < test.length; i++) {
+            test[i] = scanner.nextInt();
+        }
+
+        for (int s = 0; s < test.length - 1; s++) {
+            for (int t = s + 1; t < test.length; t++) {
+                if (test[t] > test[s]) { 
+                    int tmp = test[t];
+                    test[t] = test[s];
+                    test[s] = tmp;
+                }
+            }
+        }
+
+        System.out.println("--- 排序結果 (高到低) ---");
+        for (int i = 0; i < test.length; i++) {
+            System.out.printf("第%d名的分數是%d\n", (i + 1), test[i]);
+        }
+        scanner.close();
+    }
+}
